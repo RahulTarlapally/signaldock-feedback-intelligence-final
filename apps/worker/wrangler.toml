@@ -1,0 +1,24 @@
+name = "signaldock"
+main = "src/index.ts"
+compatibility_date = "2026-01-18"
+
+[vars]
+ENVIRONMENT = "dev"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "signaldock-db"
+database_id = "5006f99a-2411-49a1-8234-87ab7a68c541"
+migrations_dir = "migrations" 
+
+[[workflows]]
+name = "analyze-feedback"
+binding = "FEEDBACK_WORKFLOW"
+class_name = "AnalyzeFeedbackWorkflow"
+
+[[vectorize]]
+binding = "VEC"
+index_name = "signaldock-feedback"
